@@ -97,6 +97,7 @@ type (
 		CVSSMetricV31 []CVSSMetricV31 `json:"cvssMetricV31,omitempty"`
 		CVSSMetricV30 []CVSSMetricV30 `json:"cvssMetricV30,omitempty"`
 		CVSSMetricV2  []CVSSMetricV2  `json:"cvssMetricV2,omitempty"`
+		SSVCV203      []SSVCV203      `json:"ssvcV203,omitempty"`
 	}
 
 	CVSSMetricV2 struct {
@@ -299,6 +300,19 @@ type (
 		ThreatSeverity                    *string  `json:"threatSeverity,omitempty"`
 		EnvironmentalScore                *float64 `json:"environmentalScore,omitempty"`
 		EnvironmentalSeverity             *string  `json:"environmentalSeverity,omitempty"`
+	}
+
+	SSVCV203 struct {
+		Source   *string      `json:"source,omitempty"`
+		SSVCData SSVCV203Data `json:"ssvcData,omitempty"`
+	}
+
+	SSVCV203Data struct {
+		Timestamp *string             `json:"timestamp,omitempty"`
+		ID        *string             `json:"id,omitempty"`
+		Options   []map[string]string `json:"options"`
+		Role      string              `json:"role"`
+		Version   string              `json:"version"`
 	}
 
 	TypeEnum     string
