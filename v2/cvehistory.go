@@ -65,7 +65,7 @@ type (
 	Detail struct {
 		Action   *string `json:"action,omitempty"`
 		Type     string  `json:"type"`
-		OldValue *string `json:"oldValue,omitempty"`
-		NewValue *string `json:"newValue,omitempty"`
+		OldValue any     `json:"oldValue,omitempty"`
+		NewValue any     `json:"newValue,omitempty"`
 	}
 )
